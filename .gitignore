@@ -1,0 +1,14 @@
+node_modules
+.next*
+out
+data/*.db
+data/*.db-*
+public/uploads
+uploads
+.vercel
+.env.local
+.env.production
+npm-debug.log*
+.DS_Store
+coverage
+tsconfig.tsbuildinfo

@@ -1,0 +1,2512 @@
+{
+  "settings": {
+    "businessName": "Sandeep Sanitary",
+    "tagline": "Your Trusted Destination for Sanitary, Plumbing & Home Improvement Products.",
+    "heroHeadline": "Transform Your Home with Quality Sanitary Products.",
+    "heroSubtitle": "Discover premium sanitaryware, bathroom fittings, plumbing solutions, paints and home improvement products at Sandeep Sanitary.",
+    "phone": "8825388810",
+    "whatsapp": "8825388810",
+    "email": "sandeepkr93276@gmail.com",
+    "address": "Ichak More, Hazaribagh, Jharkhand, India, opposite Shiv Mandir.",
+    "landmark": "Opposite Shiv Mandir, Ichak More",
+    "mapsUrl": "https://maps.app.goo.gl/5WtDHxT3Xc1kMssj7?g_st=ac",
+    "openingHours": "8:00 AM – 9:00 PM",
+    "weeklyClosingDay": "Not specified",
+    "metaTitle": "Sandeep Sanitary | Sanitaryware & Plumbing Shop in Hazaribagh",
+    "metaDescription": "Shop sanitaryware, bathroom fittings, plumbing materials, paints, lighting and home improvement products at Sandeep Sanitary, Ichak More, Hazaribagh.",
+    "aboutTitle": "Your Trusted Local Sanitary & Home Improvement Store.",
+    "aboutBody": "Sandeep Sanitary serves customers looking for sanitaryware, plumbing materials, bathroom fittings, paints and related home improvement products from a convenient local store at Ichak More, Hazaribagh.",
+    "showSampleDataNotice": true,
+    "heroBannerImage": "/images/owner/shop-exterior.jpg",
+    "offerEnabled": false,
+    "offerTitle": "Ask about current in-store offers.",
+    "offerBody": "Contact Sandeep Sanitary for current offers and verified product pricing.",
+    "offerLink": "/contact",
+    "secondaryPhone": "",
+    "taglineHi": "सैनिटरी, प्लंबिंग और घर सुधार उत्पादों के लिए आपका भरोसेमंद स्टोर।",
+    "heroHeadlineHi": "गुणवत्तापूर्ण सैनिटरी उत्पादों से घर को बेहतर बनाएं।",
+    "heroSubtitleHi": "सैनिटरीवेयर, बाथरूम फिटिंग, प्लंबिंग, पेंट और घर सुधार के उत्पाद — Sandeep Sanitary, Ichak More, Hazaribagh में।",
+    "offerTitleHi": "दुकान में उपलब्ध ऑफ़र के बारे में पूछें।",
+    "offerBodyHi": "मौजूदा ऑफ़र और कीमत की पुष्टि के लिए Sandeep Sanitary से संपर्क करें।",
+    "aboutTitleHi": "सैनिटरी और घर सुधार के लिए आपका भरोसेमंद स्थानीय स्टोर।",
+    "aboutBodyHi": "Sandeep Sanitary, Ichak More, Hazaribagh में सैनिटरीवेयर, प्लंबिंग सामग्री, बाथरूम फिटिंग, पेंट और घर सुधार उत्पादों के लिए आपका स्थानीय स्टोर है।"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "slug": "sanitaryware",
+      "name": "Sanitaryware",
+      "nameHi": "",
+      "description": "Toilets, basins, sinks, urinals and bathroom essentials.",
+      "descriptionHi": "",
+      "image": "/images/categories/sanitaryware.svg",
+      "parentId": null,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 2,
+      "slug": "bathroom-fittings",
+      "name": "Bathroom Fittings",
+      "nameHi": "",
+      "description": "Taps, showers, health faucets and coordinated accessories.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-fittings.svg",
+      "parentId": null,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 3,
+      "slug": "plumbing-materials",
+      "name": "Plumbing Materials",
+      "nameHi": "",
+      "description": "Pipes, fittings, valves and dependable plumbing essentials.",
+      "descriptionHi": "",
+      "image": "/images/categories/plumbing-materials.svg",
+      "parentId": null,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 4,
+      "slug": "water-storage",
+      "name": "Water Storage",
+      "nameHi": "",
+      "description": "Tanks, connectors, fittings and storage accessories.",
+      "descriptionHi": "",
+      "image": "/images/categories/water-storage.svg",
+      "parentId": null,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 5,
+      "slug": "paints",
+      "name": "Paints & Painting Materials",
+      "nameHi": "",
+      "description": "Interior, exterior, primers, finishes and painting tools.",
+      "descriptionHi": "",
+      "image": "/images/categories/paints.svg",
+      "parentId": null,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 6,
+      "slug": "electrical-lighting",
+      "name": "Electrical & Lighting",
+      "nameHi": "",
+      "description": "LED lighting, switches, fans and electrical accessories.",
+      "descriptionHi": "",
+      "image": "/images/categories/electrical-lighting.svg",
+      "parentId": null,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 7,
+      "slug": "home-improvement",
+      "name": "Home Improvement & Hardware",
+      "nameHi": "",
+      "description": "Practical hardware and related home improvement products.",
+      "descriptionHi": "",
+      "image": "/images/categories/home-improvement.svg",
+      "parentId": null,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 8,
+      "slug": "wash-basins",
+      "name": "Wash Basins",
+      "nameHi": "",
+      "description": "Explore wash basins at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wash-basins.svg",
+      "parentId": 1,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 9,
+      "slug": "pedestal-wash-basins",
+      "name": "Pedestal Wash Basins",
+      "nameHi": "",
+      "description": "Explore pedestal wash basins at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pedestal-wash-basins.svg",
+      "parentId": 1,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 10,
+      "slug": "wall-hung-basins",
+      "name": "Wall Hung Basins",
+      "nameHi": "",
+      "description": "Explore wall hung basins at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wall-hung-basins.svg",
+      "parentId": 1,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 11,
+      "slug": "western-toilets",
+      "name": "Western Toilets",
+      "nameHi": "",
+      "description": "Explore western toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/western-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 12,
+      "slug": "indian-toilets",
+      "name": "Indian Toilets",
+      "nameHi": "",
+      "description": "Explore indian toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/indian-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 13,
+      "slug": "one-piece-toilets",
+      "name": "One-Piece Toilets",
+      "nameHi": "",
+      "description": "Explore one-piece toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/one-piece-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 14,
+      "slug": "two-piece-toilets",
+      "name": "Two-Piece Toilets",
+      "nameHi": "",
+      "description": "Explore two-piece toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/two-piece-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 15,
+      "slug": "wall-hung-toilets",
+      "name": "Wall Hung Toilets",
+      "nameHi": "",
+      "description": "Explore wall hung toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wall-hung-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 7,
+      "isSample": 1
+    },
+    {
+      "id": 16,
+      "slug": "floor-mounted-toilets",
+      "name": "Floor Mounted Toilets",
+      "nameHi": "",
+      "description": "Explore floor mounted toilets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/floor-mounted-toilets.svg",
+      "parentId": 1,
+      "sortOrder": 8,
+      "isSample": 1
+    },
+    {
+      "id": 17,
+      "slug": "urinals",
+      "name": "Urinals",
+      "nameHi": "",
+      "description": "Explore urinals at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/urinals.svg",
+      "parentId": 1,
+      "sortOrder": 9,
+      "isSample": 1
+    },
+    {
+      "id": 18,
+      "slug": "bathroom-sinks",
+      "name": "Bathroom Sinks",
+      "nameHi": "",
+      "description": "Explore bathroom sinks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-sinks.svg",
+      "parentId": 1,
+      "sortOrder": 10,
+      "isSample": 1
+    },
+    {
+      "id": 19,
+      "slug": "bathtubs",
+      "name": "Bathtubs",
+      "nameHi": "",
+      "description": "Explore bathtubs at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathtubs.svg",
+      "parentId": 1,
+      "sortOrder": 11,
+      "isSample": 1
+    },
+    {
+      "id": 20,
+      "slug": "bathroom-cabinets",
+      "name": "Bathroom Cabinets",
+      "nameHi": "",
+      "description": "Explore bathroom cabinets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-cabinets.svg",
+      "parentId": 1,
+      "sortOrder": 12,
+      "isSample": 1
+    },
+    {
+      "id": 21,
+      "slug": "bathroom-mirrors",
+      "name": "Bathroom Mirrors",
+      "nameHi": "",
+      "description": "Explore bathroom mirrors at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-mirrors.svg",
+      "parentId": 1,
+      "sortOrder": 13,
+      "isSample": 1
+    },
+    {
+      "id": 22,
+      "slug": "bathroom-accessories",
+      "name": "Bathroom Accessories",
+      "nameHi": "",
+      "description": "Explore bathroom accessories at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-accessories.svg",
+      "parentId": 1,
+      "sortOrder": 14,
+      "isSample": 1
+    },
+    {
+      "id": 23,
+      "slug": "flush-tanks",
+      "name": "Flush Tanks",
+      "nameHi": "",
+      "description": "Explore flush tanks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/flush-tanks.svg",
+      "parentId": 1,
+      "sortOrder": 15,
+      "isSample": 1
+    },
+    {
+      "id": 24,
+      "slug": "toilet-seats",
+      "name": "Toilet Seats",
+      "nameHi": "",
+      "description": "Explore toilet seats at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/toilet-seats.svg",
+      "parentId": 1,
+      "sortOrder": 16,
+      "isSample": 1
+    },
+    {
+      "id": 25,
+      "slug": "cisterns",
+      "name": "Cisterns",
+      "nameHi": "",
+      "description": "Explore cisterns at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/cisterns.svg",
+      "parentId": 1,
+      "sortOrder": 17,
+      "isSample": 1
+    },
+    {
+      "id": 26,
+      "slug": "bathroom-taps",
+      "name": "Bathroom Taps",
+      "nameHi": "",
+      "description": "Explore bathroom taps at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-taps.svg",
+      "parentId": 2,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 27,
+      "slug": "pillar-cocks",
+      "name": "Pillar Cocks",
+      "nameHi": "",
+      "description": "Explore pillar cocks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pillar-cocks.svg",
+      "parentId": 2,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 28,
+      "slug": "bib-cocks",
+      "name": "Bib Cocks",
+      "nameHi": "",
+      "description": "Explore bib cocks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bib-cocks.svg",
+      "parentId": 2,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 29,
+      "slug": "mixer-taps",
+      "name": "Mixer Taps",
+      "nameHi": "",
+      "description": "Explore mixer taps at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/mixer-taps.svg",
+      "parentId": 2,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 30,
+      "slug": "basin-mixers",
+      "name": "Basin Mixers",
+      "nameHi": "",
+      "description": "Explore basin mixers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/basin-mixers.svg",
+      "parentId": 2,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 31,
+      "slug": "wall-mixers",
+      "name": "Wall Mixers",
+      "nameHi": "",
+      "description": "Explore wall mixers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wall-mixers.svg",
+      "parentId": 2,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 32,
+      "slug": "shower-mixers",
+      "name": "Shower Mixers",
+      "nameHi": "",
+      "description": "Explore shower mixers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/shower-mixers.svg",
+      "parentId": 2,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 33,
+      "slug": "shower-sets",
+      "name": "Shower Sets",
+      "nameHi": "",
+      "description": "Explore shower sets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/shower-sets.svg",
+      "parentId": 2,
+      "sortOrder": 7,
+      "isSample": 1
+    },
+    {
+      "id": 34,
+      "slug": "overhead-showers",
+      "name": "Overhead Showers",
+      "nameHi": "",
+      "description": "Explore overhead showers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/overhead-showers.svg",
+      "parentId": 2,
+      "sortOrder": 8,
+      "isSample": 1
+    },
+    {
+      "id": 35,
+      "slug": "hand-showers",
+      "name": "Hand Showers",
+      "nameHi": "",
+      "description": "Explore hand showers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/hand-showers.svg",
+      "parentId": 2,
+      "sortOrder": 9,
+      "isSample": 1
+    },
+    {
+      "id": 36,
+      "slug": "shower-arms",
+      "name": "Shower Arms",
+      "nameHi": "",
+      "description": "Explore shower arms at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/shower-arms.svg",
+      "parentId": 2,
+      "sortOrder": 10,
+      "isSample": 1
+    },
+    {
+      "id": 37,
+      "slug": "health-faucets",
+      "name": "Health Faucets",
+      "nameHi": "",
+      "description": "Explore health faucets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/health-faucets.svg",
+      "parentId": 2,
+      "sortOrder": 11,
+      "isSample": 1
+    },
+    {
+      "id": 38,
+      "slug": "angle-valves",
+      "name": "Angle Valves",
+      "nameHi": "",
+      "description": "Explore angle valves at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/angle-valves.svg",
+      "parentId": 2,
+      "sortOrder": 12,
+      "isSample": 1
+    },
+    {
+      "id": 39,
+      "slug": "stop-cocks",
+      "name": "Stop Cocks",
+      "nameHi": "",
+      "description": "Explore stop cocks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/stop-cocks.svg",
+      "parentId": 2,
+      "sortOrder": 13,
+      "isSample": 1
+    },
+    {
+      "id": 40,
+      "slug": "towel-rods",
+      "name": "Towel Rods",
+      "nameHi": "",
+      "description": "Explore towel rods at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/towel-rods.svg",
+      "parentId": 2,
+      "sortOrder": 14,
+      "isSample": 1
+    },
+    {
+      "id": 41,
+      "slug": "soap-dispensers",
+      "name": "Soap Dispensers",
+      "nameHi": "",
+      "description": "Explore soap dispensers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/soap-dispensers.svg",
+      "parentId": 2,
+      "sortOrder": 15,
+      "isSample": 1
+    },
+    {
+      "id": 42,
+      "slug": "robe-hooks",
+      "name": "Robe Hooks",
+      "nameHi": "",
+      "description": "Explore robe hooks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/robe-hooks.svg",
+      "parentId": 2,
+      "sortOrder": 16,
+      "isSample": 1
+    },
+    {
+      "id": 43,
+      "slug": "floor-drains",
+      "name": "Floor Drains",
+      "nameHi": "",
+      "description": "Explore floor drains at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/floor-drains.svg",
+      "parentId": 2,
+      "sortOrder": 17,
+      "isSample": 1
+    },
+    {
+      "id": 44,
+      "slug": "waste-couplings",
+      "name": "Waste Couplings",
+      "nameHi": "",
+      "description": "Explore waste couplings at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/waste-couplings.svg",
+      "parentId": 2,
+      "sortOrder": 18,
+      "isSample": 1
+    },
+    {
+      "id": 45,
+      "slug": "bathroom-accessories-sets",
+      "name": "Bathroom Accessories Sets",
+      "nameHi": "",
+      "description": "Explore bathroom accessories sets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-accessories-sets.svg",
+      "parentId": 2,
+      "sortOrder": 19,
+      "isSample": 1
+    },
+    {
+      "id": 46,
+      "slug": "pvc-pipes",
+      "name": "PVC Pipes",
+      "nameHi": "",
+      "description": "Explore pvc pipes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pvc-pipes.svg",
+      "parentId": 3,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 47,
+      "slug": "cpvc-pipes",
+      "name": "CPVC Pipes",
+      "nameHi": "",
+      "description": "Explore cpvc pipes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/cpvc-pipes.svg",
+      "parentId": 3,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 48,
+      "slug": "upvc-pipes",
+      "name": "UPVC Pipes",
+      "nameHi": "",
+      "description": "Explore upvc pipes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/upvc-pipes.svg",
+      "parentId": 3,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 49,
+      "slug": "swr-pipes",
+      "name": "SWR Pipes",
+      "nameHi": "",
+      "description": "Explore swr pipes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/swr-pipes.svg",
+      "parentId": 3,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 50,
+      "slug": "water-supply-pipes",
+      "name": "Water Supply Pipes",
+      "nameHi": "",
+      "description": "Explore water supply pipes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/water-supply-pipes.svg",
+      "parentId": 3,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 51,
+      "slug": "pipe-fittings",
+      "name": "Pipe Fittings",
+      "nameHi": "",
+      "description": "Explore pipe fittings at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-fittings.svg",
+      "parentId": 3,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 52,
+      "slug": "pipe-elbows",
+      "name": "Pipe Elbows",
+      "nameHi": "",
+      "description": "Explore pipe elbows at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-elbows.svg",
+      "parentId": 3,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 53,
+      "slug": "pipe-tees",
+      "name": "Pipe Tees",
+      "nameHi": "",
+      "description": "Explore pipe tees at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-tees.svg",
+      "parentId": 3,
+      "sortOrder": 7,
+      "isSample": 1
+    },
+    {
+      "id": 54,
+      "slug": "pipe-bends",
+      "name": "Pipe Bends",
+      "nameHi": "",
+      "description": "Explore pipe bends at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-bends.svg",
+      "parentId": 3,
+      "sortOrder": 8,
+      "isSample": 1
+    },
+    {
+      "id": 55,
+      "slug": "reducers",
+      "name": "Reducers",
+      "nameHi": "",
+      "description": "Explore reducers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/reducers.svg",
+      "parentId": 3,
+      "sortOrder": 9,
+      "isSample": 1
+    },
+    {
+      "id": 56,
+      "slug": "sockets",
+      "name": "Sockets",
+      "nameHi": "",
+      "description": "Explore sockets at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/sockets.svg",
+      "parentId": 3,
+      "sortOrder": 10,
+      "isSample": 1
+    },
+    {
+      "id": 57,
+      "slug": "pipe-connectors",
+      "name": "Pipe Connectors",
+      "nameHi": "",
+      "description": "Explore pipe connectors at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-connectors.svg",
+      "parentId": 3,
+      "sortOrder": 11,
+      "isSample": 1
+    },
+    {
+      "id": 58,
+      "slug": "couplers",
+      "name": "Couplers",
+      "nameHi": "",
+      "description": "Explore couplers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/couplers.svg",
+      "parentId": 3,
+      "sortOrder": 12,
+      "isSample": 1
+    },
+    {
+      "id": 59,
+      "slug": "valves",
+      "name": "Valves",
+      "nameHi": "",
+      "description": "Explore valves at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/valves.svg",
+      "parentId": 3,
+      "sortOrder": 13,
+      "isSample": 1
+    },
+    {
+      "id": 60,
+      "slug": "water-connectors",
+      "name": "Water Connectors",
+      "nameHi": "",
+      "description": "Explore water connectors at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/water-connectors.svg",
+      "parentId": 3,
+      "sortOrder": 14,
+      "isSample": 1
+    },
+    {
+      "id": 61,
+      "slug": "pipe-clamps",
+      "name": "Pipe Clamps",
+      "nameHi": "",
+      "description": "Explore pipe clamps at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/pipe-clamps.svg",
+      "parentId": 3,
+      "sortOrder": 15,
+      "isSample": 1
+    },
+    {
+      "id": 62,
+      "slug": "plumbing-adhesives",
+      "name": "Plumbing Adhesives",
+      "nameHi": "",
+      "description": "Explore plumbing adhesives at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/plumbing-adhesives.svg",
+      "parentId": 3,
+      "sortOrder": 16,
+      "isSample": 1
+    },
+    {
+      "id": 63,
+      "slug": "plumbing-tools",
+      "name": "Plumbing Tools",
+      "nameHi": "",
+      "description": "Explore plumbing tools at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/plumbing-tools.svg",
+      "parentId": 3,
+      "sortOrder": 17,
+      "isSample": 1
+    },
+    {
+      "id": 64,
+      "slug": "water-tanks",
+      "name": "Water Tanks",
+      "nameHi": "",
+      "description": "Explore water tanks at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/water-tanks.svg",
+      "parentId": 4,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 65,
+      "slug": "storage-accessories",
+      "name": "Storage Accessories",
+      "nameHi": "",
+      "description": "Explore storage accessories at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/storage-accessories.svg",
+      "parentId": 4,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 66,
+      "slug": "tank-fittings",
+      "name": "Tank Fittings",
+      "nameHi": "",
+      "description": "Explore tank fittings at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/tank-fittings.svg",
+      "parentId": 4,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 67,
+      "slug": "water-tank-connectors",
+      "name": "Water Tank Connectors",
+      "nameHi": "",
+      "description": "Explore water tank connectors at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/water-tank-connectors.svg",
+      "parentId": 4,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 68,
+      "slug": "interior-wall-paint",
+      "name": "Interior Wall Paint",
+      "nameHi": "",
+      "description": "Explore interior wall paint at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/interior-wall-paint.svg",
+      "parentId": 5,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 69,
+      "slug": "exterior-wall-paint",
+      "name": "Exterior Wall Paint",
+      "nameHi": "",
+      "description": "Explore exterior wall paint at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/exterior-wall-paint.svg",
+      "parentId": 5,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 70,
+      "slug": "emulsion-paint",
+      "name": "Emulsion Paint",
+      "nameHi": "",
+      "description": "Explore emulsion paint at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/emulsion-paint.svg",
+      "parentId": 5,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 71,
+      "slug": "enamel-paint",
+      "name": "Enamel Paint",
+      "nameHi": "",
+      "description": "Explore enamel paint at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/enamel-paint.svg",
+      "parentId": 5,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 72,
+      "slug": "wall-putty",
+      "name": "Wall Putty",
+      "nameHi": "",
+      "description": "Explore wall putty at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wall-putty.svg",
+      "parentId": 5,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 73,
+      "slug": "primer",
+      "name": "Primer",
+      "nameHi": "",
+      "description": "Explore primer at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/primer.svg",
+      "parentId": 5,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 74,
+      "slug": "waterproofing",
+      "name": "Waterproofing",
+      "nameHi": "",
+      "description": "Explore waterproofing at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/waterproofing.svg",
+      "parentId": 5,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 75,
+      "slug": "wood-finishes",
+      "name": "Wood Finishes",
+      "nameHi": "",
+      "description": "Explore wood finishes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wood-finishes.svg",
+      "parentId": 5,
+      "sortOrder": 7,
+      "isSample": 1
+    },
+    {
+      "id": 76,
+      "slug": "painting-brushes",
+      "name": "Painting Brushes",
+      "nameHi": "",
+      "description": "Explore painting brushes at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/painting-brushes.svg",
+      "parentId": 5,
+      "sortOrder": 8,
+      "isSample": 1
+    },
+    {
+      "id": 77,
+      "slug": "rollers",
+      "name": "Rollers",
+      "nameHi": "",
+      "description": "Explore rollers at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/rollers.svg",
+      "parentId": 5,
+      "sortOrder": 9,
+      "isSample": 1
+    },
+    {
+      "id": 78,
+      "slug": "painting-tools",
+      "name": "Painting Tools",
+      "nameHi": "",
+      "description": "Explore painting tools at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/painting-tools.svg",
+      "parentId": 5,
+      "sortOrder": 10,
+      "isSample": 1
+    },
+    {
+      "id": 79,
+      "slug": "paint-accessories",
+      "name": "Paint Accessories",
+      "nameHi": "",
+      "description": "Explore paint accessories at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/paint-accessories.svg",
+      "parentId": 5,
+      "sortOrder": 11,
+      "isSample": 1
+    },
+    {
+      "id": 80,
+      "slug": "led-bulbs",
+      "name": "LED Bulbs",
+      "nameHi": "",
+      "description": "Explore led bulbs at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/led-bulbs.svg",
+      "parentId": 6,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 81,
+      "slug": "led-panels",
+      "name": "LED Panels",
+      "nameHi": "",
+      "description": "Explore led panels at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/led-panels.svg",
+      "parentId": 6,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 82,
+      "slug": "ceiling-lights",
+      "name": "Ceiling Lights",
+      "nameHi": "",
+      "description": "Explore ceiling lights at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/ceiling-lights.svg",
+      "parentId": 6,
+      "sortOrder": 2,
+      "isSample": 1
+    },
+    {
+      "id": 83,
+      "slug": "decorative-lights",
+      "name": "Decorative Lights",
+      "nameHi": "",
+      "description": "Explore decorative lights at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/decorative-lights.svg",
+      "parentId": 6,
+      "sortOrder": 3,
+      "isSample": 1
+    },
+    {
+      "id": 84,
+      "slug": "electrical-accessories",
+      "name": "Electrical Accessories",
+      "nameHi": "",
+      "description": "Explore electrical accessories at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/electrical-accessories.svg",
+      "parentId": 6,
+      "sortOrder": 4,
+      "isSample": 1
+    },
+    {
+      "id": 85,
+      "slug": "switches",
+      "name": "Switches",
+      "nameHi": "",
+      "description": "Explore switches at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/switches.svg",
+      "parentId": 6,
+      "sortOrder": 5,
+      "isSample": 1
+    },
+    {
+      "id": 86,
+      "slug": "wires",
+      "name": "Wires",
+      "nameHi": "",
+      "description": "Explore wires at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/wires.svg",
+      "parentId": 6,
+      "sortOrder": 6,
+      "isSample": 1
+    },
+    {
+      "id": 87,
+      "slug": "fans",
+      "name": "Fans",
+      "nameHi": "",
+      "description": "Explore fans at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/fans.svg",
+      "parentId": 6,
+      "sortOrder": 7,
+      "isSample": 1
+    },
+    {
+      "id": 88,
+      "slug": "other-lighting-products",
+      "name": "Other Lighting Products",
+      "nameHi": "",
+      "description": "Explore other lighting products at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/other-lighting-products.svg",
+      "parentId": 6,
+      "sortOrder": 8,
+      "isSample": 1
+    },
+    {
+      "id": 89,
+      "slug": "hardware-fittings",
+      "name": "Hardware Fittings",
+      "nameHi": "",
+      "description": "Explore hardware fittings at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/hardware-fittings.svg",
+      "parentId": 7,
+      "sortOrder": 0,
+      "isSample": 1
+    },
+    {
+      "id": 90,
+      "slug": "home-improvement-accessories",
+      "name": "Home Improvement Accessories",
+      "nameHi": "",
+      "description": "Explore home improvement accessories at Sandeep Sanitary. Verified product details can be added by the store administrator.",
+      "descriptionHi": "",
+      "image": "/images/categories/home-improvement-accessories.svg",
+      "parentId": 7,
+      "sortOrder": 1,
+      "isSample": 1
+    },
+    {
+      "id": 91,
+      "slug": "table-top-basins",
+      "name": "Table Top Basins",
+      "nameHi": "",
+      "description": "Explore table top basins at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/table-top-basins.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 92,
+      "slug": "countertop-basins",
+      "name": "Countertop Basins",
+      "nameHi": "",
+      "description": "Explore countertop basins at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/countertop-basins.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 93,
+      "slug": "corner-basins",
+      "name": "Corner Basins",
+      "nameHi": "",
+      "description": "Explore corner basins at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/corner-basins.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 94,
+      "slug": "wall-mounted-basins",
+      "name": "Wall Mounted Basins",
+      "nameHi": "",
+      "description": "Explore wall mounted basins at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/wall-mounted-basins.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 95,
+      "slug": "toilets-and-commodes",
+      "name": "Toilets and Commodes",
+      "nameHi": "",
+      "description": "Explore toilets and commodes at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/toilets-and-commodes.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 96,
+      "slug": "showers",
+      "name": "Showers",
+      "nameHi": "",
+      "description": "Explore showers at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/showers.svg",
+      "parentId": 2,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 97,
+      "slug": "shower-panels",
+      "name": "Shower Panels",
+      "nameHi": "",
+      "description": "Explore shower panels at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/shower-panels.svg",
+      "parentId": 2,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 98,
+      "slug": "kitchen-sinks",
+      "name": "Kitchen Sinks",
+      "nameHi": "",
+      "description": "Explore kitchen sinks at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/kitchen-sinks.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 99,
+      "slug": "bathroom-tiles",
+      "name": "Bathroom Tiles",
+      "nameHi": "",
+      "description": "Explore bathroom tiles at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/bathroom-tiles.svg",
+      "parentId": 7,
+      "sortOrder": 90,
+      "isSample": 1
+    },
+    {
+      "id": 100,
+      "slug": "sanitaryware-brands",
+      "name": "Sanitaryware Brands",
+      "nameHi": "",
+      "description": "Explore sanitaryware brands at Sandeep Sanitary. Add verified product images and prices in the owner dashboard.",
+      "descriptionHi": "",
+      "image": "/images/categories/sanitaryware-brands.svg",
+      "parentId": 1,
+      "sortOrder": 90,
+      "isSample": 1
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "slug": "sample-wall-hung-basin",
+      "name": "Wall-Hung Basin",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-BASIN-01",
+      "categoryId": 8,
+      "description": "A clean wall-hung basin concept for customer enquiries. Replace with verified inventory data.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-wall-hung-basin.svg",
+          "alt": "Wall-Hung Basin photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "sample-pedestal-wash-basin",
+      "name": "Pedestal Wash Basin",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-BASIN-02",
+      "categoryId": 9,
+      "description": "A representative pedestal basin listing awaiting owner-approved product photography.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-pedestal-wash-basin.svg",
+          "alt": "Pedestal Wash Basin photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "sample-one-piece-toilet",
+      "name": "One-Piece Toilet",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-TOILET-01",
+      "categoryId": 13,
+      "description": "Sample one-piece toilet entry for catalogue demonstration only.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-one-piece-toilet.svg",
+          "alt": "One-Piece Toilet photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "sample-basin-mixer-tap",
+      "name": "Basin Mixer Tap",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-TAP-01",
+      "categoryId": 30,
+      "description": "Sample basin mixer listing with editable specifications and pricing.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-basin-mixer-tap.svg",
+          "alt": "Basin Mixer Tap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "sample-overhead-shower",
+      "name": "Overhead Shower",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-SHOWER-01",
+      "categoryId": 34,
+      "description": "Representative overhead shower entry for testing search and enquiries.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-overhead-shower.svg",
+          "alt": "Overhead Shower photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "sample-health-faucet",
+      "name": "Health Faucet",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-FAUCET-01",
+      "categoryId": 37,
+      "description": "Sample health faucet listing. Availability must be confirmed with the store.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-health-faucet.svg",
+          "alt": "Health Faucet photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "sample-cpvc-pipe",
+      "name": "CPVC Pipe",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-PIPE-01",
+      "categoryId": 47,
+      "description": "Sample CPVC pipe listing for plumbing category demonstration.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-cpvc-pipe.svg",
+          "alt": "CPVC Pipe photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "sample-water-storage-tank",
+      "name": "Water Storage Tank",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-TANK-01",
+      "categoryId": 64,
+      "description": "Representative water tank entry with owner-editable size and colour options.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-water-storage-tank.svg",
+          "alt": "Water Storage Tank photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "sample-interior-wall-paint",
+      "name": "Interior Wall Paint",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-PAINT-01",
+      "categoryId": 68,
+      "description": "Sample paint listing with no unverified brand or coverage claims.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-interior-wall-paint.svg",
+          "alt": "Interior Wall Paint photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "sample-led-panel-light",
+      "name": "LED Panel Light",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-LIGHT-01",
+      "categoryId": 81,
+      "description": "Sample LED panel listing for lighting category demonstration.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-led-panel-light.svg",
+          "alt": "LED Panel Light photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "sample-bathroom-accessories-set",
+      "name": "Bathroom Accessories Set",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-ACCESSORY-01",
+      "categoryId": 45,
+      "description": "Representative accessories set entry awaiting verified product images.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-bathroom-accessories-set.svg",
+          "alt": "Bathroom Accessories Set photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "sample-angle-valve",
+      "name": "Angle Valve",
+      "nameHi": "",
+      "brand": "",
+      "model": "SS-DEMO-VALVE-01",
+      "categoryId": 38,
+      "description": "Sample angle valve listing with editable model and specification fields.",
+      "descriptionHi": "",
+      "specifications": {
+        "Material": "To be confirmed",
+        "Finish": "To be confirmed",
+        "Warranty": "As per verified manufacturer information"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": null,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 07:49:31",
+      "updatedAt": "2026-12-16 07:49:31",
+      "images": [
+        {
+          "url": "/images/products/sample-angle-valve.svg",
+          "alt": "Angle Valve photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "cp-bib-tap",
+      "name": "CP Bib Tap",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-001",
+      "categoryId": 28,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 450,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-bib-tap.svg",
+          "alt": "CP Bib Tap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "cp-long-body-bib-tap",
+      "name": "CP Long Body Bib Tap",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-002",
+      "categoryId": 28,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 550,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-long-body-bib-tap.svg",
+          "alt": "CP Long Body Bib Tap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "cp-pillar-cock",
+      "name": "CP Pillar Cock",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-003",
+      "categoryId": 27,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 450,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-pillar-cock.svg",
+          "alt": "CP Pillar Cock photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "cp-angle-cock",
+      "name": "CP Angle Cock",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-004",
+      "categoryId": 38,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 350,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-angle-cock.svg",
+          "alt": "CP Angle Cock photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "cp-basin-mixer",
+      "name": "CP Basin Mixer",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-005",
+      "categoryId": 30,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 1800,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-basin-mixer.svg",
+          "alt": "CP Basin Mixer photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "cp-health-faucet-set",
+      "name": "CP Health Faucet Set",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-006",
+      "categoryId": 37,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 1150,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-health-faucet-set.svg",
+          "alt": "CP Health Faucet Set photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "cp-bottle-trap",
+      "name": "CP Bottle Trap",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-007",
+      "categoryId": 44,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 650,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-bottle-trap.svg",
+          "alt": "CP Bottle Trap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "cp-floor-drain",
+      "name": "CP Floor Drain",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-008",
+      "categoryId": 43,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 280,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-floor-drain.svg",
+          "alt": "CP Floor Drain photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "cp-shower-head",
+      "name": "CP Shower Head",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-009",
+      "categoryId": 34,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 420,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-shower-head.svg",
+          "alt": "CP Shower Head photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "cp-wall-mixer-with-overhead-shower",
+      "name": "CP Wall Mixer with Overhead Shower",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-010",
+      "categoryId": 31,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 4850,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-wall-mixer-with-overhead-shower.svg",
+          "alt": "CP Wall Mixer with Overhead Shower photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "cp-towel-rod-24-inch",
+      "name": "CP Towel Rod 24 inch",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-011",
+      "categoryId": 40,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 380,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-towel-rod-24-inch.svg",
+          "alt": "CP Towel Rod 24 inch photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "cp-soap-dish",
+      "name": "CP Soap Dish",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-012",
+      "categoryId": 45,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 220,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-soap-dish.svg",
+          "alt": "CP Soap Dish photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "cp-water-tank-100-l",
+      "name": "CP Water Tank 100 L",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-CP-013",
+      "categoryId": 64,
+      "description": "Owner-supplied CP fittings price guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 2800,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/cp-water-tank-100-l.svg",
+          "alt": "CP Water Tank 100 L photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "jaquar-basin-mixer-tap",
+      "name": "Jaquar Basin Mixer Tap",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-001",
+      "categoryId": 30,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 3500,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-basin-mixer-tap.svg",
+          "alt": "Jaquar Basin Mixer Tap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "jaquar-angle-valve",
+      "name": "Jaquar Angle Valve",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-002",
+      "categoryId": 38,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 1200,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-angle-valve.svg",
+          "alt": "Jaquar Angle Valve photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "jaquar-bib-cock",
+      "name": "Jaquar Bib Cock",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-003",
+      "categoryId": 28,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 1450,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-bib-cock.svg",
+          "alt": "Jaquar Bib Cock photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "jaquar-health-faucet-with-hose",
+      "name": "Jaquar Health Faucet with Hose",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-004",
+      "categoryId": 37,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 1600,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-health-faucet-with-hose.svg",
+          "alt": "Jaquar Health Faucet with Hose photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "jaquar-bottle-trap",
+      "name": "Jaquar Bottle Trap",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-005",
+      "categoryId": 44,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 2800,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-bottle-trap.svg",
+          "alt": "Jaquar Bottle Trap photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "jaquar-floor-drain",
+      "name": "Jaquar Floor Drain",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-006",
+      "categoryId": 43,
+      "description": "Price transcribed from the owner-supplied Jaquar sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 850,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jaquar-floor-drain.svg",
+          "alt": "Jaquar Floor Drain photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "wall-hung-wc",
+      "name": "Wall Hung WC",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-007",
+      "categoryId": 15,
+      "description": "Price transcribed from the owner-supplied sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 12500,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/wall-hung-wc.svg",
+          "alt": "Wall Hung WC photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "wash-basin",
+      "name": "Wash Basin",
+      "nameHi": "",
+      "brand": "Jaquar",
+      "model": "PRICE-JAQ-008",
+      "categoryId": 8,
+      "description": "Price transcribed from the owner-supplied sanitary fittings guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 3600,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 1,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/wash-basin.svg",
+          "alt": "Wash Basin photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "accessories-overhead-shower",
+      "name": "Accessories Overhead Shower",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-ACC-001",
+      "categoryId": 34,
+      "description": "Price transcribed from the owner-supplied accessories guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 620,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/accessories-overhead-shower.svg",
+          "alt": "Accessories Overhead Shower photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "bend-shower-4-x-4-inch",
+      "name": "Bend Shower 4 x 4 inch",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-ACC-002",
+      "categoryId": 34,
+      "description": "Price transcribed from the owner-supplied accessories guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 650,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/bend-shower-4-x-4-inch.svg",
+          "alt": "Bend Shower 4 x 4 inch photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "jet-spray-with-1-m-tube",
+      "name": "Jet Spray with 1 m Tube",
+      "nameHi": "",
+      "brand": "Owner price guide",
+      "model": "PRICE-ACC-003",
+      "categoryId": 37,
+      "description": "Price transcribed from the owner-supplied accessories guide. Confirm stock and final price with Sandeep Sanitary.",
+      "descriptionHi": "",
+      "specifications": {
+        "Source": "Owner-supplied price-guide image",
+        "Price basis": "Listed price / MRP",
+        "Availability": "Confirm with Sandeep Sanitary"
+      },
+      "sizes": [],
+      "colors": [],
+      "price": 330,
+      "discountedPrice": null,
+      "stockStatus": "enquire",
+      "featured": 0,
+      "isSample": 1,
+      "createdAt": "2026-12-16 09:18:52",
+      "updatedAt": "2026-12-16 09:18:52",
+      "images": [
+        {
+          "url": "/images/products/jet-spray-with-1-m-tube.svg",
+          "alt": "Jet Spray with 1 m Tube photo placeholder",
+          "sortOrder": 0
+        }
+      ]
+    }
+  ],
+  "galleryItems": [
+    {
+      "category": "Shop Exterior",
+      "title": "Sandeep Sanitary storefront at Ichak More",
+      "caption": "Owner-supplied exterior photograph.",
+      "imageUrl": "/images/owner/shop-exterior.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Shop Interior",
+      "title": "Inside Sandeep Sanitary",
+      "caption": "Owner-supplied interior photograph with store counter and product displays.",
+      "imageUrl": "/images/owner/shop-owner-interior.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Product Shelves",
+      "title": "Product shelves and hardware display",
+      "caption": "Owner-supplied photograph of the store shelves.",
+      "imageUrl": "/images/owner/shop-interior-shelves.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Sanitaryware",
+      "title": "Sanitaryware display",
+      "caption": "Owner-supplied photograph of sanitaryware products on display.",
+      "imageUrl": "/images/owner/sanitaryware-display.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Paints",
+      "title": "Paint collection display",
+      "caption": "Owner-supplied photograph of the paint collection.",
+      "imageUrl": "/images/owner/paint-display.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Lighting",
+      "title": "Electrical and lighting products in store",
+      "caption": "Owner-supplied shelf photograph showing electrical and lighting products.",
+      "imageUrl": "/images/owner/shop-interior-shelves.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Shop Owner",
+      "title": "Shop owner at Sandeep Sanitary",
+      "caption": "Owner-supplied photograph of the shop owner at the store counter.",
+      "imageUrl": "/images/owner/shop-owner-interior.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:52"
+    },
+    {
+      "category": "Sanitaryware",
+      "title": "Sanitary fittings price guide",
+      "caption": "Owner-supplied product price-guide image.",
+      "imageUrl": "/images/owner/price-guide-jaquar.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:53"
+    },
+    {
+      "category": "Plumbing",
+      "title": "Sanitary and plumbing product collage",
+      "caption": "Owner-supplied product collage showing plumbing and home-improvement products.",
+      "imageUrl": "/images/owner/sanitary-plumbing-collage.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:18:53"
+    },
+    {
+      "category": "Sanitaryware",
+      "title": "Sanitary products collection",
+      "caption": "Owner-supplied product collage showing sanitaryware and home-improvement products.",
+      "imageUrl": "/images/owner/sanitary-products-collage.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:22:55"
+    },
+    {
+      "category": "Paints",
+      "title": "Indigo paint display",
+      "caption": "Owner-supplied photograph of the paint collection in store.",
+      "imageUrl": "/images/owner/paint-display-indigo.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:22:55"
+    },
+    {
+      "category": "Paints",
+      "title": "Asian Paints display",
+      "caption": "Owner-supplied photograph of the paint collection in store.",
+      "imageUrl": "/images/owner/paint-display-asian-paints.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:22:55"
+    },
+    {
+      "category": "Shop Owner",
+      "title": "Store certificate photograph",
+      "caption": "Owner-supplied certificate photograph. Verify the current validity and exact claim before publishing any current authorisation claim.",
+      "imageUrl": "/images/owner/shop-certificate.jpg",
+      "sortOrder": 0,
+      "isSample": 0,
+      "createdAt": "2026-12-16 09:22:55"
+    }
+  ],
+  "brands": [],
+  "projects": [],
+  "reviews": []
+}
